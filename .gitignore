@@ -1,0 +1,6 @@
+# runtime evidence, regenerated per run
+results/evidence.log
+
+# python
+__pycache__/
+*.pyc
